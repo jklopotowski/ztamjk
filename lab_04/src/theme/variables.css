@@ -1,0 +1,12 @@
+/* For information on how to create your own theme, please refer to:
+http://ionicframework.com/docs/theming/ */
+.wyswietlacz{
+    outline:1px solid cornflowerblue;
+    border-radius: 5px;
+}
+.przyciski{
+    text-align: center;
+}
+.przyciski ion-row ion-col ion-button{
+    font-size:large;
+}
