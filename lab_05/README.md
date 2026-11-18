@@ -15,40 +15,40 @@ Aplikacja zostanie udostępniona pod wskazanym w wierszu poleceń adresie (http:
 ## Obrazki
 Lista obrazków (Zakładka 1)
 
-![lista obrazków](/zrzuty/1.png)
+![lista obrazków](./1.png)
 
 Lista liczb pierwszych z komunikatem toast (Zakładka 2)
 
-![lista liczb pierwszych z komunikatem toast](/zrzuty/2.png)
+![lista liczb pierwszych z komunikatem toast](./2.png)
 
 Pokaz slajdów (Zakładka 3)
 
-![pokaz slajdów](/zrzuty/3.png)
+![pokaz slajdów](./3.png)
 
 Oba przyciski działają pośrodku listy
 
-![pokaz slajdów z działającymi przyciskami](/zrzuty/4.png)
+![pokaz slajdów z działającymi przyciskami](./4.png)
 
 Na końcu listy nie działa przycisk NEXT 
 
-![pokaz slajdów z działającym przyciskiem prev (next nie działa na końcu listy)](/zrzuty/5.png)
+![pokaz slajdów z działającym przyciskiem prev (next nie działa na końcu listy)](./5.png)
 
 Kalkulator z alertem dzielenia przez 0
 
-![alert przy dzieleniu przez 0](/zrzuty/6.png)
+![alert przy dzieleniu przez 0](./6.png)
 
 Pole czworokąta z podanego przykładu
 
-![pole prostokąta](/zrzuty/7.png)
+![pole prostokąta](./7.png)
 
 Alert bez podanych wszystkich boków
 
-![pole prostokąta - alert boki](/zrzuty/8.png)
+![pole prostokąta - alert boki](./8.png)
 
 Alert bez podania odpowiednich kątów
 
-![pole prostokąta - alert kąty](/zrzuty/9.png)
+![pole prostokąta - alert kąty](./9.png)
 
 Alert przy podaniu nieistniejącego czworokąta
 
-![pole prostokąta - alert nieistniejący czworokąt](/zrzuty/10.png)
+![pole prostokąta - alert nieistniejący czworokąt](./10.png)
